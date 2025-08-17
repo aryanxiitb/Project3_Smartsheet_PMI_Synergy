@@ -1,0 +1,170 @@
+# Site Configuration
+title: "Blackstone-Smartsheet PMI Analysis"
+description: "Comprehensive post-merger integration analysis for Blackstone's $8.4B acquisition of Smartsheet"
+url: "https://username.github.io"
+baseurl: "/blackstone-smartsheet-pmi"
+
+# Build Settings
+markdown: kramdown
+highlighter: rouge
+theme: minima
+incremental: true
+safe: false
+
+# Plugins (minimal for performance)
+plugins:
+  - jekyll-sitemap
+
+# Collections
+collections:
+  docs:
+    output: true
+    permalink: /:collection/:name/
+  models:
+    output: true
+    permalink: /:collection/:name/
+  analysis:
+    output: true
+    permalink: /:collection/:name/
+  visualizations:
+    output: true
+    permalink: /:collection/:name/
+
+# Navigation
+navigation:
+  - title: "Home"
+    url: "/"
+  - title: "Executive Summary"
+    url: "/docs/executive-summary/"
+  - title: "Deal Analysis"
+    url: "/docs/deal-analysis/"
+  - title: "Integration Plan"
+    url: "/docs/integration-plan/"
+  - title: "Synergy Analysis"
+    url: "/docs/synergy-analysis/"
+  - title: "Financial Models"
+    url: "/models/"
+  - title: "Risk Assessment"
+    url: "/docs/risk-assessment/"
+
+# Default Front Matter
+defaults:
+  - scope:
+      path: ""
+      type: "docs"
+    values:
+      layout: "default"
+      author: "Private Equity Analyst"
+  - scope:
+      path: ""
+      type: "models"
+    values:
+      layout: "default"
+      category: "financial-models"
+  - scope:
+      path: ""
+      type: "analysis"
+    values:
+      layout: "default"
+      category: "analysis"
+  - scope:
+      path: ""
+      type: "visualizations"
+    values:
+      layout: "default"
+      category: "visualizations"
+
+# SEO Settings
+author:
+  name: "Private Equity Analyst"
+  email: "analyst@example.com"
+
+twitter:
+  username: "pe_analyst"
+  card: "summary_large_image"
+
+social:
+  name: "Private Equity Analysis"
+  links:
+    - "https://linkedin.com/in/analyst"
+    - "https://github.com/username"
+
+# Analytics (Optional)
+google_analytics: "UA-XXXXXXXXX-X"
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
+  - LICENSE.txt
+
+# Include in processing
+include:
+  - _pages
+  - _docs
+  - _models
+  - _analysis
+  - _visualizations
+
+# Sass Configuration
+sass:
+  style: compressed
+  sass_dir: _sass
+
+# Permalink Structure
+permalink: pretty
+
+# Pagination
+paginate: 10
+paginate_path: "/page:num/"
+
+# Time Zone
+timezone: America/New_York
+
+# Markdown Configuration
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
+
+# Code Highlighting
+highlighter: rouge
+rouge:
+  line_numbers: true
+
+# Site Features
+show_excerpts: true
+show_dir_listing: false
+
+# Custom Variables
+project:
+  name: "Blackstone-Smartsheet PMI"
+  version: "1.0"
+  date: "2024"
+  deal_value: "$8.4B"
+  synergies: "$50M+"
+  timeline: "3 years"
+
+# Contact Information
+contact:
+  email: "contact@example.com"
+  linkedin: "https://linkedin.com/in/analyst"
+  github: "https://github.com/username/blackstone-smartsheet-pmi"
+
+# Footer
+footer_content: "© 2024 Private Equity Analysis. This project demonstrates comprehensive M&A and PMI analysis capabilities."
+
+# Custom CSS/JS
+custom_css: "/assets/css/custom.css"
+custom_js: "/assets/js/custom.js"
